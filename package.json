@@ -17,7 +17,7 @@
   "author": "SerekKiri & MiXerek",
   "license": "ISC",
   "dependencies": {
-    "axios": "^0.18.0",
+    "axios": "^0.31.1",
     "discord.js": "^11.4.2",
     "nodemon": "^2.0.3",
     "turndown": "^5.0.1"
